@@ -1,0 +1,333 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MedSecure Hospital Management System - Design System
+   Healthcare-focused design with emphasis on trust, clarity, and security
+   All colors in HSL format for proper theming
+*/
+
+@layer base {
+  :root {
+    /* Primary - Medical Teal */
+    --primary: 187 72% 39%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Background & Surface */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    
+    /* Cards & Elevated Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    
+    /* Secondary - Slate Blue */
+    --secondary: 215 25% 93%;
+    --secondary-foreground: 222 47% 11%;
+    
+    /* Muted */
+    --muted: 215 20% 95%;
+    --muted-foreground: 215 16% 47%;
+    
+    /* Accent - Sky Blue */
+    --accent: 199 89% 48%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Destructive - Alert Red */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Success - Medical Green */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    /* Warning - Amber */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    /* Info - Blue */
+    --info: 217 91% 60%;
+    --info-foreground: 0 0% 100%;
+    
+    /* Border & Input */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 187 72% 39%;
+    
+    /* Radius */
+    --radius: 0.625rem;
+    
+    /* Sidebar */
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 187 72% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 18%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 47% 20%;
+    --sidebar-ring: 187 72% 50%;
+    
+    /* Custom Healthcare Colors */
+    --medical-teal: 187 72% 39%;
+    --medical-blue: 210 100% 45%;
+    --medical-navy: 222 47% 11%;
+    --medical-light: 199 89% 96%;
+    
+    /* Security Status Colors */
+    --secure: 142 71% 45%;
+    --caution: 38 92% 50%;
+    --alert: 0 72% 51%;
+    
+    /* Role Colors */
+    --role-admin: 280 65% 55%;
+    --role-doctor: 187 72% 39%;
+    --role-nurse: 340 65% 55%;
+    --role-lab: 199 89% 48%;
+    --role-patient: 142 71% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(187 72% 39%) 0%, hsl(199 89% 48%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(222 47% 18%) 50%, hsl(187 72% 25%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    --gradient-secure: linear-gradient(135deg, hsl(142 71% 45%) 0%, hsl(160 84% 39%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.1), 0 2px 4px -2px hsl(222 47% 11% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(222 47% 11% / 0.1), 0 4px 6px -4px hsl(222 47% 11% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(222 47% 11% / 0.1), 0 8px 10px -6px hsl(222 47% 11% / 0.1);
+    --shadow-card: 0 1px 3px 0 hsl(222 47% 11% / 0.1), 0 1px 2px -1px hsl(222 47% 11% / 0.1);
+    --shadow-elevated: 0 10px 40px -10px hsl(187 72% 39% / 0.2);
+  }
+
+  .dark {
+    --primary: 187 72% 50%;
+    --primary-foreground: 222 47% 11%;
+    
+    --background: 222 47% 8%;
+    --foreground: 210 40% 98%;
+    
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+    
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 40% 98%;
+    
+    --secondary: 222 47% 18%;
+    --secondary-foreground: 210 40% 98%;
+    
+    --muted: 222 47% 15%;
+    --muted-foreground: 215 20% 65%;
+    
+    --accent: 199 89% 48%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+    
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 40%;
+    --warning-foreground: 0 0% 100%;
+    
+    --border: 222 47% 20%;
+    --input: 222 47% 20%;
+    --ring: 187 72% 50%;
+    
+    --sidebar-background: 222 47% 6%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 187 72% 50%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 47% 12%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 222 47% 15%;
+    --sidebar-ring: 187 72% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  /* Healthcare Card Variants */
+  .card-elevated {
+    @apply bg-card rounded-lg border shadow-md;
+    box-shadow: var(--shadow-card);
+  }
+  
+  .card-secure {
+    @apply bg-card rounded-lg border-2 border-success/20;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .card-warning {
+    @apply bg-card rounded-lg border-2 border-warning/30;
+    box-shadow: var(--shadow-card);
+  }
+  
+  .card-alert {
+    @apply bg-card rounded-lg border-2 border-destructive/30;
+    box-shadow: var(--shadow-card);
+  }
+  
+  /* Medical Status Indicators */
+  .status-secure {
+    @apply bg-success text-success-foreground;
+  }
+  
+  .status-caution {
+    @apply bg-warning text-warning-foreground;
+  }
+  
+  .status-alert {
+    @apply bg-destructive text-destructive-foreground;
+  }
+  
+  /* Role Badges */
+  .badge-admin {
+    background-color: hsl(var(--role-admin));
+    @apply text-white;
+  }
+  
+  .badge-doctor {
+    background-color: hsl(var(--role-doctor));
+    @apply text-white;
+  }
+  
+  .badge-nurse {
+    background-color: hsl(var(--role-nurse));
+    @apply text-white;
+  }
+  
+  .badge-lab {
+    background-color: hsl(var(--role-lab));
+    @apply text-white;
+  }
+  
+  .badge-patient {
+    background-color: hsl(var(--role-patient));
+    @apply text-white;
+  }
+  
+  /* Hero Section */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  
+  /* Secure Input Fields */
+  .input-secure {
+    @apply border-2 border-success/30 focus:border-success focus:ring-success/20;
+  }
+  
+  /* Animated Elements */
+  .animate-pulse-gentle {
+    animation: pulse-gentle 3s ease-in-out infinite;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-slide-up {
+    animation: slide-up 0.5s ease-out;
+  }
+  
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+  }
+}
+
+@layer utilities {
+  /* Text Gradients */
+  .text-gradient-primary {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Glass Effect */
+  .glass {
+    @apply backdrop-blur-md bg-white/80 border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply backdrop-blur-md bg-black/40 border border-white/10;
+  }
+}
+
+/* Animations */
+@keyframes pulse-gentle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 10px hsl(187 72% 39% / 0.3);
+  }
+  to {
+    box-shadow: 0 0 20px hsl(187 72% 39% / 0.6);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full hover:bg-primary/50;
+}
+
+/* Focus States for Accessibility */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-primary;
+}
